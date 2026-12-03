@@ -8,6 +8,12 @@ Nano 20K:
 * **Gemini Wing** (1987), shown sideways: it is a vertical game, see below
 * **Back Fire** (1988)
 
+<img src="rygar-cab.jpg" alt="Rygar arcade cabinet" />
+
+<img src="rygar-pcb.jpg" alt="Rygar PCB" />
+
+<img src="rygart.jpg" alt="Japanese Rygar artwork" />
+
 It uses the board layer of Dan MacDonald's
 [NanoTrojan](https://github.com/danboid/nanotrojan) /
 [NanoDeco](https://github.com/danboid/nanodeco): the same SNES controller
