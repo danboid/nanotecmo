@@ -1,0 +1,17 @@
+src/jtframe_patch/jtframe_board_sdram.v
+src/jtframe_patch/jtframe_sdram64.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_sdram64_bank.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_sdram64_rfsh.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_sdram64_init.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_sdram64_latch.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_burst_sdram.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_burst_io.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_burst_mux.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_burst_ctrl.v
+$JTCORES/modules/jtframe/hdl/sdram/jtframe_burst_mode.v
+$JTCORES/modules/jtframe/hdl/clocking/jtframe_frac_cen.v
+src/tang_sdram.v
+src/sdram_cal_sweep.v
+sim/cal/cal_sdram_model.v
+sim/cal/tb_cal.v
+$JTCORES/modules/jtframe/hdl/ver/jtframe_romrq_rdy_check.v

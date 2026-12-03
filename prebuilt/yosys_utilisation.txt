@@ -1,0 +1,48 @@
+
+77. Printing statistics.
+
+=== nanotecmo ===
+
+   Number of wires:              12448
+   Number of wire bits:          41647
+   Number of public wires:       12448
+   Number of public wire bits:   41647
+   Number of ports:                 32
+   Number of port bits:             86
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              16965
+     $scopeinfo                    141
+     ALU                          1533
+     CLKDIV                          1
+     DFF                           655
+     DFFC                           40
+     DFFCE                         499
+     DFFE                         2529
+     DFFN                           19
+     DFFP                            2
+     DFFPE                         109
+     DFFR                          211
+     DFFRE                        1517
+     DFFS                           18
+     DFFSE                         175
+     DPB                             3
+     DPX9B                          23
+     GND                             1
+     IBUF                            4
+     IOBUF                          32
+     LUT1                          114
+     LUT2                         1903
+     LUT3                         3017
+     LUT4                         4245
+     OBUF                           50
+     OSER10                          3
+     RAM16SDP4                     104
+     SDPX9B                          3
+     SP                              2
+     SPX9                            5
+     TLVDS_OBUF                      4
+     VCC                             1
+     rPLL                            2
+

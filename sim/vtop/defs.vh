@@ -1,0 +1,17 @@
+`define JTFRAME_MCLK 48000000
+`define JTFRAME_SHIFT 0
+`define JTFRAME_SIGNED_SND 1
+`define JTFRAME_RFSH_N 11'd1
+`define JTFRAME_RFSH_WC 11
+`define JTFRAME_RFSH_M 11'd1536
+`define JTFRAME_COLORW 4
+`define JTFRAME_180SHIFT 0
+`define JTFRAME_HEADER 16
+`define TV80_REFRESH
+`define HDMI_NO_SERIALIZER
+`ifndef EVERY
+`define EVERY 20
+`endif
+`ifndef GAMEFRAMES
+`define GAMEFRAMES 60
+`endif

@@ -1,0 +1,3 @@
+From https://github.com/hutch31/tv80 commit 66a131c (rtl/core). tv80_core.v and
+tv80_mcode.v are patched to behave as the current T80 (marked "NanoTrojan";
+see "Changes to tv80" in the README).
